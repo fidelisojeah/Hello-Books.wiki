@@ -12,14 +12,18 @@ This is usually happens when there is an issue with your server-side, to fix:
 ## How do I edit a book?
 
 This can only be done by the admin
+
 ``` Sign in as an admin, 
 the option to edit would be available to you
-when you view the book```
+when you view the book
+```
 
 ## I am viewing the book but I can't borrow
 
 You might be signed in as an admin.
-```Sign out from that account and sign in as a regular user```
+```
+Sign out from that account and sign in as a regular user
+```
 _When this does not work_
 It may be because the quantity of the book is not enough: which could happen
 - if admin has made that book unavailable for borrow
